@@ -4,7 +4,7 @@ step1. add gradle Plugin in eclipse
 
 step2. add gradle Location in eclipse
 
-step3. create a new gradle project --New->other->Gradle  // .gradle file on your system(Local Repository)
+step3. create a new gradle project ->New->other->Gradle Projects  // .gradle file on your system(Local Repository)
 
 step4. build.gradle //add  dependencies
 

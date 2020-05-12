@@ -6,11 +6,11 @@ refer
 _https://www.tutorialspoint.com/gradle/gradle_installation.htm_
 
 
-  * download/install         //set the GRADLE_HOME
+  * download/install            //set the GRADLE_HOME
 
-*   gradle -v                //verify the gradle installation
+*   gradle -v                    //verify the gradle installation
 
-*   build.gradle             //is compared to pom.xml in maven 
+*   build.gradle                  //is compared to pom.xml in maven 
 
 
   Dependency Configurations:-

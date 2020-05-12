@@ -7,9 +7,10 @@ There are three phases of any gradle Build Lifecycle
 
 2.configuration- gradle determies which Tasks needs to be run and in which order.
 
-3.exceution-   * compile
-*  
-*                Process Resources
+3.exceution- 
+   *             compile
+ 
+*                 Process Resources
 
 * 			   classes
 * 	

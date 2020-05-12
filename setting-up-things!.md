@@ -61,4 +61,25 @@ _https://docs.gradle.org/current/userguide/userguide.html_
 
 
 
+		
+		
+		
+						   
+Resources-
+
+https://gradle.org/install/
+
+https://www.youtube.com/watch?v=RrVURuzcFhY
+
+https://www.youtube.com/watch?v=1aA949H-shk
+
+https://www.youtube.com/watch?v=Nabjqv8KDgc // 
+
+https://automationstepbystep.com  
+
+
+
+
+
+
 

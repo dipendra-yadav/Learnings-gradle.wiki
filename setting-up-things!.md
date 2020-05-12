@@ -65,17 +65,17 @@ _https://docs.gradle.org/current/userguide/userguide.html_
 		
 		
 						   
-Resources-
+**Resources-**
 
-https://gradle.org/install/
+_https://gradle.org/install/_
 
-https://www.youtube.com/watch?v=RrVURuzcFhY
+_https://www.youtube.com/watch?v=RrVURuzcFhY_
 
-https://www.youtube.com/watch?v=1aA949H-shk
+_https://www.youtube.com/watch?v=1aA949H-shk_
 
-https://www.youtube.com/watch?v=Nabjqv8KDgc // 
+_https://www.youtube.com/watch?v=Nabjqv8KDgc // _
 
-https://automationstepbystep.com  
+_https://automationstepbystep.com  _
 
 
 

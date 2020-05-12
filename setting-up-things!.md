@@ -51,4 +51,13 @@ uploadArchives {
 
 
 
+**References**
+
+_https://gradle.org/_
+
+_https://docs.gradle.org/current/userguide/userguide.html_
+
+
+
+
 

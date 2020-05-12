@@ -50,13 +50,3 @@ uploadArchives {
 }
 
 
-
-**//To compile and execute a gradle Project**
-
-> gradle tasks                   //all tasks Runnable By Gradle
-
-> gradle assemble
-
-> gradle build                 //Like mvn  install to build the Project(compile and make jar)
-
-> gradle run                   //run the gradle project

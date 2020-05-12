@@ -14,6 +14,7 @@ _https://www.tutorialspoint.com/gradle/gradle_installation.htm_
 
 
   Dependency Configurations:-
+
   Compile - The dependencies required to compile the production source of the project.
 
   Runtime - The dependencies required by the production classes at runtime. By default, also includes the compile time dependencies.
